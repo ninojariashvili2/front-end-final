@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vesta Home - modern and comfortable furniture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Georgian', sans-serif;
+            background-color: #FBF9F6;
+        }
+        .serif-font {
+            font-family: 'Playfair Display', 'Noto Sans Georgian', serif;
+        }
+    </style>
+</head>
+<body class="text-stone-800 antialiased overflow-x-hidden">
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#FBF9F6]/90 backdrop-blur-md border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <span class="serif-font text-stone-900 font-bold text-2xl tracking-wide">VESTA<span class="text-amber-700">.</span></span>
+            </div>
+            <div class="hidden md:flex items-center space-x-10 text-sm font-medium text-stone-600">
+                <a href="#collections" class="hover:text-amber-800 transition">Collections</a>
+                <a href="#about" class="hover:text-amber-800 transition">About Us</a>
+                <a href="#products" class="hover:text-amber-800 transition">Popular</a>
+                <a href="#showroom" class="hover:text-amber-800 transition">Showroom</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button class="text-stone-700 hover:text-amber-800 transition relative">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" /></svg>
+                    <span class="absolute -top-1 -right-1 bg-amber-700 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">2</span>
+                </button>
+                <a href="#products" class="hidden sm:inline-block bg-stone-900 hover:bg-stone-800 text-white text-xs font-semibold px-5 py-3 tracking-wider uppercase transition">catalog</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=2000&auto=format&fit=crop" alt="Interior" class="w-full h-full object-cover brightness-[0.85]">
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10 w-full py-20">
+            <div class="max-w-2xl bg-[#FBF9F6]/90 backdrop-blur-md p-8 md:p-12 lg:p-16 border border-stone-200/50 shadow-xl">
+                <span class="text-amber-800 text-xs font-bold tracking-widest uppercase block mb-4">New Collection 2026</span>
+                <h1 class="serif-font text-4xl md:text-5xl lg:text-6xl font-normal text-stone-900 leading-[1.2] mb-6">
+                    create <br><span class="italic text-amber-800">comfortable</span> space
+                </h1>
+                <p class="text-stone-600 text-sm md:text-base mb-8 leading-relaxed">
+                    The perfect balance of aesthetics and functionality. Eco-friendly materials and refined design that give your home a unique character.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#products" class="bg-stone-900 hover:bg-stone-800 text-white text-center font-medium text-sm px-8 py-4 transition uppercase tracking-wider">Buy Now</a>
+                    <a href="#collections" class="border border-stone-400 hover:border-stone-900 text-stone-900 text-center font-medium text-sm px-8 py-4 transition uppercase tracking-wider">Look For</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="collections" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-amber-800 text-xs font-bold tracking-widest uppercase block mb-2">Categories</span>
+                    <h2 class="serif-font text-3xl md:text-4xl text-stone-900">Organize Your Home by Living Spaces</h2>
+                </div>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group cursor-pointer overflow-hidden relative aspect-[4/5] bg-stone-100">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=800&auto=format&fit=crop" alt="Living Room" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/60 via-transparent to-transparent flex items-end p-8">
+                        <div>
+                            <h3 class="serif-font text-2xl text-white mb-2">Living Room</h3>
+                            <span class="text-xs text-stone-300 uppercase tracking-widest group-hover:text-white transition">See More &rarr;</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="group cursor-pointer overflow-hidden relative aspect-[4/5] bg-stone-100">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=800&auto=format&fit=crop" alt="Bedroom" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/60 via-transparent to-transparent flex items-end p-8">
+                        <div>
+                            <h3 class="serif-font text-2xl text-white mb-2">Bedroom</h3>
+                            <span class="text-xs text-stone-300 uppercase tracking-widest group-hover:text-white transition">See More &rarr;</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="group cursor-pointer overflow-hidden relative aspect-[4/5] bg-stone-100 sm:col-span-2 lg:col-span-1">
+                    <img src="https://images.unsplash.com/photo-1556912173-3bb406ef7e77?q=80&w=800&auto=format&fit=crop" alt="Kitchen" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/60 via-transparent to-transparent flex items-end p-8">
+                        <div>
+                            <h3 class="serif-font text-2xl text-white mb-2">Kitchen and Dining room</h3>
+                            <span class="text-xs text-stone-300 uppercase tracking-widest group-hover:text-white transition">See More &rarr;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-24 bg-[#FBF9F6]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span class="text-amber-800 text-xs font-bold tracking-widest uppercase block mb-2">Best Models</span>
+                <h2 class="serif-font text-3xl md:text-4xl text-stone-900">Best Models</h2>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group">
+                    <div class="aspect-square bg-white border border-stone-200 overflow-hidden relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?q=80&w=600&auto=format&fit=crop" alt="Chair" class="w-full h-full object-cover group-hover:scale-102 transition duration-500">
+                        <span class="absolute top-4 left-4 bg-amber-700 text-white text-[10px] font-bold uppercase tracking-wider px-2 py-1">Top</span>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-medium text-stone-900 text-sm">Chair „Nordic Minimalist“</h3>
+                            <p class="text-xs text-stone-500 mt-1">Oak Wood, Textile</p>
+                        </div>
+                        <span class="font-semibold text-stone-900 text-sm">380 $</span>
+                    </div>
+                </div>
+                <div class="group">
+                    <div class="aspect-square bg-white border border-stone-200 overflow-hidden relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=600&auto=format&fit=crop" alt="Armchair" class="w-full h-full object-cover group-hover:scale-102 transition duration-500">
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-medium text-stone-900 text-sm">Armchair „Ochre Velvet“</h3>
+                            <p class="text-xs text-stone-500 mt-1">Velvet, Metal Legs</p>
+                        </div>
+                        <span class="font-semibold text-stone-900 text-sm">720 $</span>
+                    </div>
+                </div>
+                <div class="group">
+                    <div class="aspect-square bg-white border border-stone-200 overflow-hidden relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?q=80&w=600&auto=format&fit=crop" alt="Lamp" class="w-full h-full object-cover group-hover:scale-102 transition duration-500">
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-medium text-stone-900 text-sm">torscher „Aura Brass“</h3>
+                            <p class="text-xs text-stone-500 mt-1">Warm Light</p>
+                        </div>
+                        <span class="font-semibold text-stone-900 text-sm">290 ₾</span>
+                    </div>
+                </div>
+                <div class="group">
+                    <div class="aspect-square bg-white border border-stone-200 overflow-hidden relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=600&auto=format&fit=crop" alt="Table" class="w-full h-full object-cover group-hover:scale-102 transition duration-500">
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-medium text-stone-900 text-sm">Magazine Table „Walnut Round“</h3>
+                            <p class="text-xs text-stone-500 mt-1">Walnut Wood</p>
+                        </div>
+                        <span class="font-semibold text-stone-900 text-sm">450 $</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-stone-900 text-stone-100 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-amber-500 text-xs font-bold tracking-widest uppercase block mb-2">Why Vesta?</span>
+                    <h2 class="serif-font text-3xl md:text-5xl text-white leading-tight mb-8">Quality That Lasts for Generations</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="w-8 h-8 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-400 shrink-0">✓</div>
+                            <div>
+                                <h4 class="font-semibold text-white">Natural Materials</h4>
+                                <p class="text-stone-400 text-sm mt-1">We use only certified, sustainably sourced wood and hypoallergenic fabrics.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-8 h-8 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-400 shrink-0">✓</div>
+                            <div>
+                                <h4 class="font-semibold text-white">free consultation</h4>
+                                <p class="text-stone-400 text-sm mt-1">Our professional interior designers will help you choose the perfect furniture for your space.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-8 h-8 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-400 shrink-0">✓</div>
+                            <div>
+                                <h4 class="font-semibold text-white">2-Year Warranty</h4>
+                                <p class="text-stone-400 text-sm mt-1">All furniture frames and mechanisms are covered by a full official warranty</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative aspect-video lg:aspect-square bg-stone-800">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1000&auto=format&fit=crop" alt="Craftsmanship" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-950 text-stone-400 py-16 text-sm border-t border-stone-900">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+            <div class="md:col-span-2">
+                <span class="serif-font text-white font-bold text-2xl tracking-wide block mb-4">VESTA<span class="text-amber-500">.</span></span>
+                <p class="max-w-sm text-stone-500 leading-relaxed">create your dream interior with us. visit us to Brooklyn showroom everyday.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold uppercase tracking-wider text-xs mb-4">contact</h4>
+                <ul class="space-y-2 text-stone-500">
+                    <li>533 Nostrand Ave, Brooklyn, NY 11216, United States</li>
+                    <li>+1 718-789-1155</li>
+                    <li>info@vestahome.ge</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold uppercase tracking-wider text-xs mb-4">socials</h4>
+                <ul class="space-y-2 text-stone-500">
+                    <li><a href="#" class="hover:text-amber-500 transition">Facebook</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Instagram</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-stone-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-600">
+            <p>&copy; 2026 Vesta Home. all rights are protected.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-stone-400 transition">rules and conditions</a>
+                <a href="#" class="hover:text-stone-400 transition">privacy</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
